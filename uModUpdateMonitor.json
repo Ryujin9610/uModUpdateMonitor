@@ -1,0 +1,18 @@
+{
+  "AutomaticChecks": true,
+  "CheckOnStartup": false,
+  "CheckIntervalMinutes": 60,
+  "RequestSpacingSeconds": 2.0,
+  "RequestTimeoutSeconds": 20.0,
+  "RateLimitCooldownSeconds": 60.0,
+  "RetryAttempts": 3,
+  "RetryDelaySeconds": 5.0,
+  "VerifyFileHashes": true,
+  "MaximumDownloadBytes": 2097152,
+  "ManualDownloadsEnabled": true,
+  "RequireBulkConfirmation": true,
+  "LogCheckResults": true,
+  "CheckLogFile": "uModUpdateMonitor-checks.log",
+  "IgnorePlugins": []
+}
+
