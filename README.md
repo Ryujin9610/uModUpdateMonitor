@@ -22,3 +22,7 @@ Commands are available in chat and the server console. Downloads are written to 
 ## Checks and safety
 
 The config controls automatic checks, startup checks, request spacing and timeout, rate limit cooldown, retry count and delay, maximum download size, hash verification, and manual download behavior. The checker honors HTTP `Retry-After` responses. File verification is read-only and does not replace plugin files.
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
