@@ -2,6 +2,8 @@
 
 A uMod/Oxide plugin that checks installed plugins against uMod metadata, reports version and file hash status, and supports manual downloads for detected updates.
 
+This project is made with AI.
+
 ## Installation
 
 1. Copy `uModUpdateMonitor.cs` to your server's `oxide/plugins` directory.
