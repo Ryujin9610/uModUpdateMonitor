@@ -2,7 +2,7 @@
 
 A uMod/Oxide plugin that checks installed plugins against uMod metadata, reports version and file hash status, and supports manual downloads for detected updates.
 
-This project is made with AI.
+**Warning:** This project was made with AI assistance. Review and verify the code before use.
 
 ## Installation
 
